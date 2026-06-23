@@ -41,14 +41,14 @@ Clone this repository and copy the skill folder into your Codex skills directory
 ### Windows PowerShell
 
 ```powershell
-git clone https://github.com/<your-org-or-user>/ai-huokebao-diagnosis-skill.git
+git clone https://github.com/beddy-zn/ai-huokebao-diagnosis-skill.git
 Copy-Item -Recurse -Force ".\ai-huokebao-diagnosis-skill\ai-huokebao-diagnosis" "$env:USERPROFILE\.codex\skills\ai-huokebao-diagnosis"
 ```
 
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/<your-org-or-user>/ai-huokebao-diagnosis-skill.git
+git clone https://github.com/beddy-zn/ai-huokebao-diagnosis-skill.git
 mkdir -p ~/.codex/skills
 cp -R ai-huokebao-diagnosis-skill/ai-huokebao-diagnosis ~/.codex/skills/
 ```
@@ -96,4 +96,3 @@ This public package does not include:
 ## License
 
 MIT License. See [LICENSE](LICENSE).
-

@@ -11,7 +11,7 @@
 3. From this local folder, add the GitHub remote:
 
 ```bash
-git remote add origin https://github.com/<your-org-or-user>/ai-huokebao-diagnosis-skill.git
+git remote add origin https://github.com/beddy-zn/ai-huokebao-diagnosis-skill.git
 git branch -M main
 git push -u origin main
 ```
@@ -31,4 +31,3 @@ gh repo create ai-huokebao-diagnosis-skill --public --source=. --remote=origin -
 - [ ] Confirm no customer raw data files were added.
 - [ ] Confirm no credentials, tokens, or local-only paths were added.
 - [ ] Confirm `ai-huokebao-diagnosis/SKILL.md` is visible at repository root level under the skill folder.
-

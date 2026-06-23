@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.doc
+*.pptx
+*.pdf
+node_modules/
+.env
+.env.*
+
